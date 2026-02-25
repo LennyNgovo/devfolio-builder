@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevFolio Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>DevFolio Builder</h1>
+    <p>Create a beautiful dev portfolio — instantly.</p>
+  </header>
+
+  <main>
+
+    <section class="builder">
+
+      <form id="form">
+
+        <h2>Your Info</h2>
+
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="text" id="role" placeholder="Role (e.g. Frontend Developer)">
+
+        <textarea id="bio" placeholder="Short Professional Summary"></textarea>
+
+        <h3>Skills</h3>
+        <input type="text" id="skills" placeholder="Enter skills comma separated">
+
+        <h3>Projects (one per line)</h3>
+        <textarea id="projects"
+          placeholder="Title - Description - Live Link - GitHub Link"></textarea>
+
+        <h3>Social</h3>
+        <input type="text" id="github" placeholder="GitHub URL">
+        <input type="text" id="linkedin" placeholder="LinkedIn URL">
+        <input type="email" id="email" placeholder="Email">
+
+        <h3>Template Style</h3>
+        <select id="template">
+          <option value="modern">Modern</option>
+          <option value="minimal">Minimal</option>
+        </select>
+
+        <button type="submit">Generate Portfolio</button>
+
+      </form>
+
+      <section class="preview">
+        <h2>Live Preview</h2>
+        <iframe id="preview"></iframe>
+      </section>
+
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.0/jszip.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+
